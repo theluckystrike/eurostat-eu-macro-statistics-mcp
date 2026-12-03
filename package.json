@@ -1,0 +1,54 @@
+{
+  "name": "eurostat-eu-macro-statistics-mcp",
+  "version": "1.0.0",
+  "description": "Live Eurostat Statistics 1.0 API over MCP for European Union HICP inflation, quarterly GDP growth, monthly unemployment, general government debt, and custom dataset queries.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/eurostat-eu-macro-statistics-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/eurostat-eu-macro-statistics-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/eurostat-eu-macro-statistics-mcp/",
+  "bin": {
+    "eurostat-eu-macro-statistics-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "eurostat",
+    "european-union",
+    "hicp-inflation",
+    "gdp",
+    "unemployment",
+    "macroeconomics",
+    "cloudflare-workers"
+  ]
+}

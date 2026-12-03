@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/eurostat-eu-macro-statistics-mcp",
+  "title": "Eurostat EU Macro Statistics MCP",
+  "description": "Live Eurostat EU macro statistics for HICP inflation, GDP growth, unemployment, and public debt.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/eurostat-eu-macro-statistics-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/eurostat-eu-macro-statistics-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://eurostat-eu-macro-statistics-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
