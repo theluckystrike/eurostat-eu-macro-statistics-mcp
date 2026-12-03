@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/eurostat-eu-macro-statistics-mcp",
   "title": "Eurostat EU Macro Statistics MCP",
   "description": "Live Eurostat EU macro statistics for HICP inflation, GDP growth, unemployment, and public debt.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/eurostat-eu-macro-statistics-mcp",
     "source": "github"
